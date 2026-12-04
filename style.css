@@ -1,9 +1,27 @@
-
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 :root {
     --green: hsl(171, 66%, 44%);
     --blue:hsl(233, 100%, 69%);
     --gray-700: hsl(210, 10%, 33%);
     --gray-500: hsl(201, 11%, 66%);
+}
+
+/*colors for p*/
+.text-color{
+    color:var(--gray-500);
+}
+
+button{
+    border:none
+}
+
+button:hover{
+    opacity: 0.8;
+    
 }
 
 .image-copy{
@@ -19,11 +37,11 @@
 
 .title-center{
     text-align: center;
+    margin: 20px 0px;
 }
 
 .text-center{
     text-align: center;
-    color: var(--gray-500);
 }
 
 .buttons{
@@ -53,6 +71,10 @@ h3{
     text-align: center;
 }
 
+.text-1-padding{
+    padding-bottom: 20px;
+}
+
 .text-max-widht{
     max-width: 500px;
     text-align: center;
@@ -67,11 +89,20 @@ h3{
 
 .monitor-container img{
     margin-right: 50px;
-    transform: translateX(-10%)
+    transform: translateX(-10%);
+    width: 100%;
 }
 
 .monitor-text{
     max-width: 400px;
+}
+
+.monitor-text-padding{
+    padding-bottom: 50px;
+}
+
+.monitor-title-padding{
+    padding-bottom: 20px;
 }
 
 .text-container{
@@ -81,6 +112,10 @@ h3{
     max-width: 500px;
     text-align: center;
     margin: 0 auto;
+}
+
+.text-padding{
+    padding: 30px;
 }
 
 .image-devices{
@@ -100,6 +135,7 @@ h3{
 .card-container {
     display: flex;
     justify-content: space-between;
+    align-items: center;
     max-width: 1000px;
     margin: 0 auto;
 }
@@ -107,6 +143,10 @@ h3{
 .card {
     max-width: 300px;
     text-align: center;
+}
+
+.card-padding{
+    padding-bottom: 20px;
 }
 
 .sponsor{
@@ -120,4 +160,112 @@ h3{
     margin: 0 auto;
     text-align: center;
     max-width: 500px;
+}
+
+.text-4-padding{
+    padding-bottom: 20px;
+}
+
+.footer-bcg{
+    background-color: var(--gray-500);
+}
+
+footer{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 0fr 2fr;
+  align-items: center;
+  gap: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+  height: 120px;
+}
+
+.footer-text{
+    color: var(--gray-700);
+}
+
+.footer-text-padding{
+    padding-bottom: 20px;
+}
+
+.footer-text p:hover{
+    color:hsl(171, 66%, 44%);
+    cursor: pointer;
+}
+
+.logos {
+  grid-column: 6;
+  justify-self: end;
+  display: flex;
+  gap: 30px;
+}
+
+/* Cant use color for svg*/
+.logos img:hover{
+    filter: brightness(0) saturate(100%) invert(61%) sepia(43%) saturate(650%) hue-rotate(119deg) brightness(90%) contrast(90%);
+    cursor: pointer;
+}
+
+
+.logo-c{
+    width: 50px;
+}
+
+@media(max-width:1200px){
+    .buttons{
+        display: flex;
+        flex-direction: column;
+
+    }
+    .button-ios{
+        width: 90%;
+        margin: 0 auto;
+        margin-bottom: 20px;
+    }
+    .button-mac{
+        width: 90%;
+        margin: 0 auto;
+    }
+
+    .monitor-container{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .monitor-container img{
+        transform: translateX(0);
+        margin: 0;
+        margin-bottom: 50px;
+    }
+    .monitor-text{
+        text-align: center;
+    }
+
+    .card-container{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .sponsor{
+        display: flex;
+        flex-direction: column;
+        width: 100px;
+    }
+    .sponsor img{
+        padding-bottom: 50px;
+    }
+   footer{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+        height: 500px;
+   }
+
+   .logos{
+    margin-top: 30px;
+   }
+
+   
 }
